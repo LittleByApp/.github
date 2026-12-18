@@ -12,10 +12,10 @@
 
 <p align="center">
   <img src="assets/home.png" width="160" alt="Home"/>
+  <img src="assets/assistant.png" width="160" alt="Voice assistant"/>
   <img src="assets/progress.png" width="160" alt="Progress"/>
   <img src="assets/lily-ai.png" width="160" alt="Lily AI chat"/>
-  <img src="assets/calendar.png" width="160" alt="Calendar"/>
-  <img src="assets/profile.png" width="160" alt="Profile"/>
+  <img src="assets/circle.png" width="160" alt="Your circle of friends"/>
 </p>
 
 ---
